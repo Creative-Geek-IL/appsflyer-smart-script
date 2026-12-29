@@ -1,0 +1,5 @@
+homepage: 'https://www.trackingchef.com/'
+documentation: 'https://github.com/Creative-Geek-IL/appsflyer-smart-script'
+versions:
+  - sha: 040c9a01ebfc14a3950efd87c2149ea035e3814a
+    changeNotes: First version.
